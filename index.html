@@ -80,14 +80,14 @@
     .quick-list a:hover { background: var(--primary-light); border-color: var(--primary); color: var(--primary-dark); }
     .head-grid { display: grid; grid-template-columns: 0.75fr 1.25fr; gap: 40px; align-items: center; }
     .head-img-box { background: linear-gradient(145deg, var(--primary-light), #dbeafe); border-radius: 20px; padding: 24px; text-align: center; border: 1px solid #cbd5e1; }
-    .avatar-placeholder { width: 170px; height: 170px; margin: 0 auto 16px; border-radius: 50%; background: var(--white); display: grid; place-items: center; font-size: 4.5rem; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); border: 4px solid var(--primary); }
+    .head-photo { width: 170px; height: 170px; margin: 0 auto 16px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--white); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); border: 4px solid var(--primary); }
     .head-msg h3 { font-size: 1.75rem; color: var(--primary-dark); margin-bottom: 14px; }
     .head-msg p { color: #334155; font-size: 1.06rem; margin-bottom: 16px; text-align: justify; }
     .head-sign { border-left: 4px solid var(--accent); padding-left: 14px; margin-top: 20px; }
     .teachers-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); gap: 20px; }
     .teacher-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 16px; text-align: center; transition: 0.25s; }
     .teacher-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); border-color: #a7f3d0; }
-    .t-avatar { width: 82px; height: 82px; margin: 0 auto 12px; border-radius: 50%; background: var(--primary-light); display: grid; place-items: center; font-size: 2rem; border: 2px solid #a7f3d0; }
+    .t-photo { width: 92px; height: 92px; margin: 0 auto 12px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--primary-light); border: 3px solid #a7f3d0; }
     .teacher-card h4 { font-size: 1.08rem; color: var(--primary-dark); }
     .teacher-card .role { color: var(--secondary); font-weight: 600; font-size: 0.9rem; margin: 4px 0 8px; }
     .teacher-card .sub { display: inline-block; background: var(--bg-light); padding: 3px 12px; border-radius: 50px; font-size: 0.82rem; color: var(--text-muted); border: 1px solid var(--border); }
@@ -216,9 +216,9 @@
   <section class="section bg-soft" id="about">
     <div class="container head-grid">
       <div class="head-img-box">
-        <div class="avatar-placeholder">👨‍🏫</div>
+        <img class="head-photo" src="pramanshu.jpg" alt="প্রমাংশু কুমার বিশ্বাস" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://w3.org viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23e8f5ef%22/><text x=%2250%22 y=%2265%22 font-size=%2250%22 text-anchor=%22middle%22>👨‍🏫</text></svg>'">
         <h3 style="color: var(--primary-dark);">প্রমাংশু কুমার বিশ্বাস</h3>
-        <p style="color: var(--secondary); font-weight: 600; font-size: 0.95rem;">সহকারী প্রধান শিক্ষক (ভারপ্রাপ্ত প্রধান শিক্ষক)</p>
+        <p style="color: var(--secondary); font-weight: 600; font-size: 0.95rem;">প্রধান শিক্ষক</p>
         <p style="color: var(--text-muted); font-size: 0.88rem;">গাভা এ. কে. এম. আদর্শ মাধ্যমিক বিদ্যালয়</p>
       </div>
       <div class="head-msg">
@@ -227,7 +227,7 @@
         <p>১৯৭০ সালে প্রতিষ্ঠিত গাভা এ. কে. এম. আদর্শ মাধ্যমিক বিদ্যালয় প্রতিষ্ঠালগ্ন থেকেই সাতক্ষীরা সদর অঞ্চলের শিক্ষাবিস্তারে আলোকবর্তিকা হিসেবে কাজ করে যাচ্ছে। একবিংশ শতাব্দীর চ্যালেঞ্জ মোকাবিলায় শিক্ষার্থীদের আধুনিক তথ্যপ্রযুক্তি, বিজ্ঞানমনস্কতা ও মানবিক মূল্যবোধে গড়ে তোলাই আমাদের মূল লক্ষ্য।</p>
         <div class="head-sign">
           <strong style="color: var(--primary-dark); font-size: 1.15rem;">প্রমাংশু কুমার বিশ্বাস</strong>
-          <div style="color: var(--text-muted); font-size: 0.92rem;">সহকারী প্রধান শিক্ষক, গাভা এ. কে. এম. আদর্শ মাধ্যমিক বিদ্যালয়, সাতক্ষীরা সদর।</div>
+          <div style="color: var(--text-muted); font-size: 0.92rem;">প্রধান শিক্ষক, গাভা এ. কে. এম. আদর্শ মাধ্যমিক বিদ্যালয়, সাতক্ষীরা সদর।</div>
         </div>
       </div>
     </div>
@@ -240,20 +240,20 @@
         <p>যশোর শিক্ষা বোর্ড অনুমোদিত বিদ্যালয়ের অভিজ্ঞ শিক্ষকমণ্ডলীর তালিকা।</p>
       </div>
       <div class="teachers-grid">
-        <div class="teacher-card"><div class="t-avatar">👨‍💼</div><h4>প্রমাংশু কুমার বিশ্বাস</h4><div class="role">সহকারী প্রধান শিক্ষক</div><span class="sub">যোগদান: ২০০০</span></div>
-        <div class="teacher-card"><div class="t-avatar">👨‍🏫</div><h4>দীপঙ্কর বিশ্বাস</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০০০</span></div>
-        <div class="teacher-card"><div class="t-avatar">👨‍🏫</div><h4>মোঃ ফারুক হোসেন</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০০২</span></div>
-        <div class="teacher-card"><div class="t-avatar">👨‍🏫</div><h4>মৃত্যুঞ্জয় কুমার ঢালী</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০০৪</span></div>
-        <div class="teacher-card"><div class="t-avatar">👨‍🏫</div><h4>সঞ্জয় কুমার দাশ</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০১১</span></div>
-        <div class="teacher-card"><div class="t-avatar">👩‍🏫</div><h4>অপর্ণা রানী</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০১৩</span></div>
-        <div class="teacher-card"><div class="t-avatar">👨‍🏫</div><h4>প্রবীর কুমার বাছাড়</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০১৪</span></div>
-        <div class="teacher-card"><div class="t-avatar">👩‍🏫</div><h4>সুইটি দাস</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০১৫</span></div>
-        <div class="teacher-card"><div class="t-avatar">👨‍🏫</div><h4>সুশান্ত কুমার দাস</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০১৫</span></div>
-        <div class="teacher-card"><div class="t-avatar">👨‍🏫</div><h4>দেবব্রত কুমার দাস</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০১৫</span></div>
-        <div class="teacher-card"><div class="t-avatar">👩‍🏫</div><h4>বিলকিস নাহার</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০২২</span></div>
-        <div class="teacher-card"><div class="t-avatar">👨‍🏫</div><h4>মোঃ রবিউল ইসলাম</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০২৩</span></div>
-        <div class="teacher-card"><div class="t-avatar">👨‍🏫</div><h4>মোঃ আল-মাসুদ</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০২৪</span></div>
-        <div class="teacher-card"><div class="t-avatar">📚</div><h4>মোঃ শামীমুর রহমান</h4><div class="role">গ্রন্থাগারিক (Librarian)</div><span class="sub">যোগদান: ২০১১</span></div>
+        <div class="teacher-card"><img class="t-photo" src="pramanshu.jpg" alt="প্রমাংশু কুমার বিশ্বাস"><h4>প্রমাংশু কুমার বিশ্বাস</h4><div class="role">প্রধান শিক্ষক</div><span class="sub">যোগদান: ২০০০</span></div>
+        <div class="teacher-card"><img class="t-photo" src="dipankar.jpg" alt="দীপঙ্কর বিশ্বাস"><h4>দীপঙ্কর বিশ্বাস</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০০০</span></div>
+        <div class="teacher-card"><img class="t-photo" src="faruk.jpg" alt="মোঃ ফারুক হোসেন"><h4>মোঃ ফারুক হোসেন</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০০২</span></div>
+        <div class="teacher-card"><img class="t-photo" src="mritunjoy.jpg" alt="মৃত্যুঞ্জয় কুমার ঢালী"><h4>মৃত্যুঞ্জয় কুমার ঢালী</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০০৪</span></div>
+        <div class="teacher-card"><img class="t-photo" src="sanjoy.jpg" alt="সঞ্জয় কুমার দাশ"><h4>সঞ্জয় কুমার দাশ</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০১১</span></div>
+        <div class="teacher-card"><img class="t-photo" src="aparna.jpg" alt="অপর্ণা রানী"><h4>অপর্ণা রানী</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০১৩</span></div>
+        <div class="teacher-card"><img class="t-photo" src="probir.jpg" alt="প্রবীর কুমার বাছাড়"><h4>প্রবীর কুমার বাছাড়</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০১৪</span></div>
+        <div class="teacher-card"><img class="t-photo" src="sweety.jpg" alt="সুইটি দাস"><h4>সুইটি দাস</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০১৫</span></div>
+        <div class="teacher-card"><img class="t-photo" src="susanta.jpg" alt="সুশান্ত কুমার দাস"><h4>সুশান্ত কুমার দাস</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০১৫</span></div>
+        <div class="teacher-card"><img class="t-photo" src="debbrato.jpg" alt="দেবব্রত কুমার দাস"><h4>দেবব্রত কুমার দাস</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০১৫</span></div>
+        <div class="teacher-card"><img class="t-photo" src="bilkish.jpg" alt="বিলকিস নাহার"><h4>বিলকিস নাহার</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০২২</span></div>
+        <div class="teacher-card"><img class="t-photo" src="rabiul.jpg" alt="মোঃ রবিউল ইসলাম"><h4>মোঃ রবিউল ইসলাম</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০২৩</span></div>
+        <div class="teacher-card"><img class="t-photo" src="almasud.jpg" alt="মোঃ আল-মাসুদ"><h4>মোঃ আল-মাসুদ</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">যোগদান: ২০২৪</span></div>
+        <div class="teacher-card"><img class="t-photo" src="shamimur.jpg" alt="মোঃ শামীমুর রহমান"><h4>মোঃ শামীমুর রহমান</h4><div class="role">গ্রন্থাগারিক (Librarian)</div><span class="sub">যোগদান: ২০১১</span></div>
       </div>
     </div>
   </section>
@@ -320,6 +320,12 @@
       dialog.showModal();
     }
     dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+    document.querySelectorAll('.t-photo').forEach(img => {
+      img.onerror = function() {
+        this.onerror = null;
+        this.src = "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23e8f5ef'/><text x='50' y='65' font-size='48' text-anchor='middle'>👨‍🏫</text></svg>";
+      };
+    });
   </script>
 </body>
 </html>
