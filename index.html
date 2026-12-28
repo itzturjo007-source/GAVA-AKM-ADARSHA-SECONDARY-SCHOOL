@@ -80,14 +80,14 @@
     .quick-list a:hover { background: var(--primary-light); border-color: var(--primary); color: var(--primary-dark); }
     .head-grid { display: grid; grid-template-columns: 0.75fr 1.25fr; gap: 40px; align-items: center; }
     .head-img-box { background: linear-gradient(145deg, var(--primary-light), #dbeafe); border-radius: 20px; padding: 24px; text-align: center; border: 1px solid #cbd5e1; }
-    .head-photo { width: 170px; height: 170px; margin: 0 auto 16px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--white); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); border: 4px solid var(--primary); }
+    .head-photo { width: 170px; height: 170px; margin: 0 auto 16px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--white); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); border: 4px solid var(--primary); display: block; }
     .head-msg h3 { font-size: 1.75rem; color: var(--primary-dark); margin-bottom: 14px; }
     .head-msg p { color: #334155; font-size: 1.06rem; margin-bottom: 16px; text-align: justify; }
     .head-sign { border-left: 4px solid var(--accent); padding-left: 14px; margin-top: 20px; }
     .teachers-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); gap: 20px; }
     .teacher-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 16px; text-align: center; transition: 0.25s; }
     .teacher-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); border-color: #a7f3d0; }
-    .t-photo { width: 92px; height: 92px; margin: 0 auto 12px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--primary-light); border: 3px solid #a7f3d0; }
+    .t-photo { width: 92px; height: 92px; margin: 0 auto 12px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--primary-light); border: 3px solid #a7f3d0; display: block; }
     .teacher-card h4 { font-size: 1.08rem; color: var(--primary-dark); }
     .teacher-card .role { color: var(--secondary); font-weight: 600; font-size: 0.9rem; margin: 4px 0 8px; }
     .teacher-card .sub { display: inline-block; background: var(--bg-light); padding: 3px 12px; border-radius: 50px; font-size: 0.82rem; color: var(--text-muted); border: 1px solid var(--border); }
@@ -216,7 +216,7 @@
   <section class="section bg-soft" id="about">
     <div class="container head-grid">
       <div class="head-img-box">
-        <img class="head-photo" src="pramanshu.jpg" alt="প্রমাংশু কুমার বিশ্বাস" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://w3.org viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23e8f5ef%22/><text x=%2250%22 y=%2265%22 font-size=%2250%22 text-anchor=%22middle%22>👨‍🏫</text></svg>'">
+        <img class="head-photo" src="pramanshu.jpg" alt="প্রমাংশু কুমার বিশ্বাস">
         <h3 style="color: var(--primary-dark);">প্রমাংশু কুমার বিশ্বাস</h3>
         <p style="color: var(--secondary); font-weight: 600; font-size: 0.95rem;">প্রধান শিক্ষক</p>
         <p style="color: var(--text-muted); font-size: 0.88rem;">গাভা এ. কে. এম. আদর্শ মাধ্যমিক বিদ্যালয়</p>
@@ -320,15 +320,18 @@
       dialog.showModal();
     }
     dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
-    document.querySelectorAll('.t-photo').forEach(img => {
+    const fallbackImg = "data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://w3.org' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23e8f5ef'/%3E%3Ctext x='50' y='65' font-size='48' text-anchor='middle'%3E%F0%9F%91%A8%E2%80%8D%F0%9F%8F%AB%3C/text%3E%3C/svg%3E";
+    document.querySelectorAll('.head-photo, .t-photo').forEach(img => {
       img.onerror = function() {
         this.onerror = null;
-        this.src = "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23e8f5ef'/><text x='50' y='65' font-size='48' text-anchor='middle'>👨‍🏫</text></svg>";
+        this.src = fallbackImg;
       };
     });
   </script>
 </body>
 </html>
+
+
 
 
 
