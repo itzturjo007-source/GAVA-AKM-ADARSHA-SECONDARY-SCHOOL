@@ -1,0 +1,15 @@
+// মোবাইল মেনু খোলা ও বন্ধ করা
+const menuBtn = document.getElementById('menuBtn');
+const navMenu = document.getElementById('navMenu');
+menuBtn.addEventListener('click', () => {
+  navMenu.classList.toggle('active');
+});
+
+// নোটিশের "বিস্তারিত" বাটনে ক্লিক করলে পপ-আপ বক্স খোলা
+function openNotice(title, date, body) {
+  document.getElementById('mTitle').textContent = title;
+  document.getElementById('mDate').textContent = 'প্রকাশের তারিখ: ' + date;
+  document.getElementById('mBody').textContent = body;
+  document.getElementById('noticeDialog').showModal();
+}
+
