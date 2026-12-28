@@ -235,7 +235,8 @@
     <div class="container">
       <div class="sec-header"><span class="sec-tag">শিক্ষকমণ্ডলী</span><h2>আমাদের শ্রদ্ধেয় শিক্ষকবৃন্দ</h2></div>
       <div class="teachers-grid">
-        <div class="teacher-card"><div class="t-avatar">👨‍💼</div><h4>প্রধান শিক্ষক</h4><div class="role">প্রধান শিক্ষক</div><span class="sub">প্রশাসন ও শিক্ষা</span></div>
+        <div class="teacher-card"><div 6-9="t-avatar">👨‍💼</div><h4>প্রধান শিক্ষক</h4><div class="PRAMANSHU KUMAR BISWAS
+                                                                          ">প্রধান শিক্ষক</div><span class="SCAINCE">প্রশাসন ও শিক্ষা</span></div>
         <div class="teacher-card"><div class="t-avatar">👨‍🏫</div><h4>সহকারী প্রধান শিক্ষক</h4><div class="role">সহকারী প্রধান শিক্ষক</div><span class="sub">একাডেমিক পরিচালনা</span></div>
         <div class="teacher-card"><div class="t-avatar">🔬</div><h4>সিনিয়র শিক্ষক (বিজ্ঞান)</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">গণিত ও বিজ্ঞান</span></div>
         <div class="teacher-card"><div class="t-avatar">📚</div><h4>সিনিয়র শিক্ষক (মানবিক)</h4><div class="role">সহকারী শিক্ষক</div><span class="sub">বাংলা ও ইংরেজি</span></div>
@@ -270,9 +271,9 @@
         <div class="card">
           <h3 style="color: var(--primary-dark); margin-bottom: 20px;">বিদ্যালয় অফিস ঠিকানা</h3>
           <div class="c-row"><div class="c-icon">📍</div><div><strong>ঠিকানা:</strong><p style="color: var(--text-muted);">গাভা, সাতক্ষীরা সদর, সাতক্ষীরা, বাংলাদেশ (পোস্ট কোড: ৯৪০০)</p></div></div>
-          <div class="c-row"><div class="c-icon">📞</div><div><strong>মোবাইল নম্বর:</strong><p><a href="tel:+8801700000000" style="color: var(--primary); font-weight: 600;">+৮৮০ ১৭০০-০০০০০০</a></p></div></div>
-          <div class="c-row"><div class="c-icon">✉️</div><div><strong>ইমেইল:</strong><p><a href="mailto:gavaschool118831@gmail.com" style="color: var(--secondary);">gavaschool118831@gmail.com</a></p></div></div>
-          <div class="c-row"><div class="c-icon">⏰</div><div><strong>অফিস সময়সূচি:</strong><p style="color: var(--text-muted);">রবিবার থেকে বৃহস্পতিবার (সকাল ১০:০০ – বিকাল ৪:০০)</p></div></div>
+          <div class="c-row"><div class="c-icon">📞</div><div><strong>মোবাইল নম্বর:</strong><p><a href="tel:+8801720530964" style="color: var(--primary); font-weight: 600;">+৮৮০ ১৭20530964</a></p></div></div>
+          <div class="c-row"><div class="c-icon">✉️</div><div><strong>ইমেইল:</strong><p><a href="mailto:PRAMANSHU45@gmail.com" style="color: var(--secondary);">PRAMANSHU45@gmail.com</a></p></div></div>
+          <div class="c-row"><div class="c-icon">⏰</div><div><strong>অফিস সময়সূচি:</strong><p style="color: var(--text-muted);">রবিবার থেকে বৃহস্পতিবার (সকাল 09:০০ – বিকাল 3:০০)</p></div></div>
         </div>
         <div class="map-box card" style="padding: 10px;">
           <iframe title="সাতক্ষীরা সদর মানচিত্র" loading="lazy" src="https://openstreetmap.org"></iframe>
